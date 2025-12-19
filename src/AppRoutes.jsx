@@ -1,9 +1,9 @@
 import React from 'react';
 import { Routes, Route } from 'react-router-dom';
 import Layout from './components/Layout/Layout';
-import Lab1 from './pages/Lab1/Lab1';
-import Lab2 from './pages/Lab2/Lab2';
-import Lab3 from './pages/Lab3/Lab3';
+import Lab1 from './pages/lab1/Lab1';
+import Lab2 from './pages/lab2/Lab2';
+import Lab3 from './pages/lab3/Lab3';
 import TodoList from './pages/todo-list/TodoList';
 
 const AppRoutes = () => {
